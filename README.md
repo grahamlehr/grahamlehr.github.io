@@ -18,9 +18,9 @@ An experiment to make a password generator [Noise](https://grahamlehr.github.io/
 
 **MD to PDF**
 
-[MD to PDF](https://grahamlehr.github.io/tools/MD-2-PDF.html)
+[MD to PDF](https://grahamlehr.github.io/MD-2-PDF/)
 
-A full featured browser based Markdown editor and converter that does everthing locally.
+A full featured browser based Markdown editor and converter that does everything locally. No Markdown knowledge needed: type or paste plain text, then use the toolbar for headings, bold, lists, links, tables and page breaks.
 
 **AeroCAD DWG Viewer**
 
